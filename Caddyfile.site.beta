@@ -1,0 +1,3 @@
+argo.somi.{$WEBSITE_HOST} {
+	reverse_proxy argo:3000
+}

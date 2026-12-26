@@ -1,0 +1,15 @@
+services:
+  argo:
+    build:
+      context: ./argo
+      dockerfile: Dockerfile.dev
+    container_name: argo
+    image: site/argo
+    volumes:
+      - ./argo:/src
+    env_file:
+      - ./argo/.env
+    expose:
+      - "3000"
+    networks:
+      - sites

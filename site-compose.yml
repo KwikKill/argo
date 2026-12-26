@@ -1,0 +1,14 @@
+services:
+  argo:
+    build:
+      context: ./argo
+      dockerfile: Dockerfile
+    container_name: argo
+    image: site/argo
+    env_file:
+      - ./argo/.env
+    expose:
+      - "3000"
+    networks:
+      - sites
+    restart: unless-stopped

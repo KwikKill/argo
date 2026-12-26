@@ -1,0 +1,4 @@
+argo.somi.{$WEBSITE_HOST} {
+	import forward_auth
+	reverse_proxy argo:3000
+}
